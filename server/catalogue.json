@@ -1,0 +1,725 @@
+[
+ {
+  "code": "DR-101",
+  "kind": "drone",
+  "series": "Tello",
+  "name": "DJI Tello",
+  "price": 15000,
+  "stock": 14,
+  "warranty": 6,
+  "summary": "A palm-sized first drone for practising and learning to code. Stable indoor flight with a 720p camera.",
+  "specs": [
+   "Weight 80 g",
+   "Flight time up to 13 minutes",
+   "720p HD video",
+   "Programmable with Scratch and Python"
+  ],
+  "photos": [
+   "DR-101-1.webp",
+   "DR-101-2.webp",
+   "DR-101-3.webp",
+   "DR-101-4.webp",
+   "DR-101-5.webp",
+   "DR-101-6.webp"
+  ]
+ },
+ {
+  "code": "DR-102",
+  "kind": "drone",
+  "series": "Spark",
+  "name": "DJI Spark",
+  "price": 200000,
+  "stock": 6,
+  "warranty": 12,
+  "summary": "A compact camera drone that launches from your hand and answers to gestures.",
+  "specs": [
+   "Weight 300 g",
+   "Flight time up to 16 minutes",
+   "1080p stabilised video",
+   "Gesture control and QuickShot modes"
+  ],
+  "photos": [
+   "DR-102-1.webp",
+   "DR-102-2.webp",
+   "DR-102-3.webp",
+   "DR-102-4.webp",
+   "DR-102-5.webp",
+   "DR-102-6.webp"
+  ]
+ },
+ {
+  "code": "DR-103",
+  "kind": "drone",
+  "series": "Mavic Air",
+  "name": "DJI Mavic Air",
+  "price": 278000,
+  "stock": 5,
+  "warranty": 12,
+  "summary": "A folding travel drone with 4K video and a three-axis gimbal.",
+  "specs": [
+   "Weight 430 g",
+   "Flight time up to 21 minutes",
+   "4K video, 12 MP photos",
+   "Folds to fit a jacket pocket"
+  ],
+  "photos": [
+   "DR-103-1.webp",
+   "DR-103-2.webp",
+   "DR-103-3.webp",
+   "DR-103-4.webp",
+   "DR-103-5.webp",
+   "DR-103-6.webp"
+  ]
+ },
+ {
+  "code": "DR-104",
+  "kind": "drone",
+  "series": "Mavic Pro",
+  "name": "DJI Mavic Pro Platinum",
+  "price": 588000,
+  "stock": 4,
+  "warranty": 12,
+  "summary": "Longer and quieter flights in a folding airframe, for serious photography on the move.",
+  "specs": [
+   "Flight time up to 30 minutes",
+   "4K video, 12 MP photos",
+   "Range up to 7 km",
+   "Low-noise propellers"
+  ],
+  "photos": [
+   "DR-104-1.webp",
+   "DR-104-2.webp",
+   "DR-104-3.webp",
+   "DR-104-4.webp",
+   "DR-104-5.webp",
+   "DR-104-6.webp"
+  ]
+ },
+ {
+  "code": "DR-105",
+  "kind": "drone",
+  "series": "Phantom 3",
+  "name": "DJI Phantom 3 SE",
+  "price": 205000,
+  "stock": 3,
+  "warranty": 6,
+  "summary": "The classic white Phantom with a stabilised 4K camera at an entry price.",
+  "specs": [
+   "Flight time up to 25 minutes",
+   "4K video, 12 MP photos",
+   "GPS and vision positioning",
+   "Range up to 4 km"
+  ],
+  "photos": [
+   "DR-105-1.webp",
+   "DR-105-2.webp",
+   "DR-105-3.webp",
+   "DR-105-4.webp",
+   "DR-105-5.webp"
+  ]
+ },
+ {
+  "code": "DR-106",
+  "kind": "drone",
+  "series": "Phantom 4",
+  "name": "DJI Phantom 4 Advanced",
+  "price": 680500,
+  "stock": 3,
+  "warranty": 12,
+  "summary": "A one-inch 20 MP sensor and mechanical shutter for professional aerial images.",
+  "specs": [
+   "Flight time up to 30 minutes",
+   "1-inch 20 MP sensor",
+   "4K video at 60 fps",
+   "Obstacle sensing"
+  ],
+  "photos": [
+   "DR-106-1.webp",
+   "DR-106-2.webp",
+   "DR-106-3.webp",
+   "DR-106-4.webp",
+   "DR-106-5.webp",
+   "DR-106-6.webp"
+  ]
+ },
+ {
+  "code": "DR-107",
+  "kind": "drone",
+  "series": "Inspire 2",
+  "name": "DJI Inspire 2",
+  "price": 478483,
+  "stock": 2,
+  "warranty": 12,
+  "summary": "A cinema platform for film crews. The camera and gimbal are sold separately.",
+  "specs": [
+   "Maximum speed 94 km/h",
+   "Flight time up to 27 minutes",
+   "Dual-operator control",
+   "Camera not included"
+  ],
+  "photos": [
+   "DR-107-1.webp",
+   "DR-107-2.webp",
+   "DR-107-3.webp",
+   "DR-107-4.webp",
+   "DR-107-5.webp",
+   "DR-107-6.webp"
+  ]
+ },
+ {
+  "code": "DR-108",
+  "kind": "drone",
+  "series": "Matrice 200",
+  "name": "DJI Matrice 200",
+  "price": 405000,
+  "stock": 2,
+  "warranty": 12,
+  "summary": "A rugged, weather-resistant platform for inspection and survey work.",
+  "specs": [
+   "Folding industrial airframe",
+   "Flight time up to 38 minutes without payload",
+   "Built-in ADS-B receiver",
+   "Supports interchangeable cameras"
+  ],
+  "photos": [
+   "DR-108-1.webp",
+   "DR-108-2.webp",
+   "DR-108-3.webp",
+   "DR-108-4.webp",
+   "DR-108-5.webp",
+   "DR-108-6.webp"
+  ]
+ },
+ {
+  "code": "DR-109",
+  "kind": "drone",
+  "series": "Agras MG-1",
+  "name": "DJI Agras MG-1S",
+  "price": 778483,
+  "stock": 2,
+  "warranty": 12,
+  "summary": "An eight-rotor crop-spraying drone for farms and plantations.",
+  "specs": [
+   "10 litre spray tank",
+   "Eight rotors, folding arms",
+   "Terrain-following flight",
+   "Splash and dust resistant"
+  ],
+  "photos": [
+   "DR-109-1.webp",
+   "DR-109-2.webp",
+   "DR-109-3.webp",
+   "DR-109-4.webp",
+   "DR-109-5.webp"
+  ]
+ },
+ {
+  "code": "AC-201",
+  "kind": "accessory",
+  "series": "Spark",
+  "name": "Spark propellers",
+  "price": 10000,
+  "stock": 20,
+  "warranty": 3,
+  "summary": "Replacement part for the DJI Spark. Check your model before ordering.",
+  "specs": [
+   "Fits DJI Spark",
+   "Checked before dispatch"
+  ],
+  "photos": [
+   "AC-201-1.webp",
+   "AC-201-2.webp",
+   "AC-201-3.webp"
+  ]
+ },
+ {
+  "code": "AC-202",
+  "kind": "accessory",
+  "series": "Spark",
+  "name": "Spark brushless motor",
+  "price": 10000,
+  "stock": 12,
+  "warranty": 3,
+  "summary": "Replacement part for the DJI Spark. Check your model before ordering.",
+  "specs": [
+   "Fits DJI Spark",
+   "Checked before dispatch"
+  ],
+  "photos": [
+   "AC-202-1.webp",
+   "AC-202-2.webp",
+   "AC-202-3.webp"
+  ]
+ },
+ {
+  "code": "AC-203",
+  "kind": "accessory",
+  "series": "Spark",
+  "name": "Spark flight batteries, set of 4",
+  "price": 22000,
+  "stock": 8,
+  "warranty": 3,
+  "summary": "Replacement part for the DJI Spark. Check your model before ordering.",
+  "specs": [
+   "Fits DJI Spark",
+   "Checked before dispatch"
+  ],
+  "photos": [
+   "AC-203-1.webp",
+   "AC-203-2.webp",
+   "AC-203-3.webp",
+   "AC-203-4.webp"
+  ]
+ },
+ {
+  "code": "AC-204",
+  "kind": "accessory",
+  "series": "Spark",
+  "name": "Spark body shell",
+  "price": 37000,
+  "stock": 3,
+  "warranty": 3,
+  "summary": "Replacement part for the DJI Spark. Check your model before ordering.",
+  "specs": [
+   "Fits DJI Spark",
+   "Checked before dispatch"
+  ],
+  "photos": [
+   "AC-204-1.webp",
+   "AC-204-2.webp",
+   "AC-204-3.webp",
+   "AC-204-4.webp"
+  ]
+ },
+ {
+  "code": "AC-205",
+  "kind": "accessory",
+  "series": "Spark",
+  "name": "Spark gimbal camera",
+  "price": 30000,
+  "stock": 4,
+  "warranty": 3,
+  "summary": "Replacement part for the DJI Spark. Check your model before ordering.",
+  "specs": [
+   "Fits DJI Spark",
+   "Checked before dispatch"
+  ],
+  "photos": [
+   "AC-205-1.webp",
+   "AC-205-2.webp",
+   "AC-205-3.webp",
+   "AC-205-4.webp"
+  ]
+ },
+ {
+  "code": "AC-211",
+  "kind": "accessory",
+  "series": "Mavic Pro",
+  "name": "Mavic Pro body parts",
+  "price": 35000,
+  "stock": 3,
+  "warranty": 3,
+  "summary": "Replacement part for the DJI Mavic Pro. Check your model before ordering.",
+  "specs": [
+   "Fits DJI Mavic Pro",
+   "Checked before dispatch"
+  ],
+  "photos": [
+   "AC-211-1.webp",
+   "AC-211-2.webp",
+   "AC-211-3.webp",
+   "AC-211-4.webp",
+   "AC-211-5.webp"
+  ]
+ },
+ {
+  "code": "AC-212",
+  "kind": "accessory",
+  "series": "Mavic Pro",
+  "name": "Mavic Pro gimbal camera",
+  "price": 45000,
+  "stock": 4,
+  "warranty": 3,
+  "summary": "Replacement part for the DJI Mavic Pro. Check your model before ordering.",
+  "specs": [
+   "Fits DJI Mavic Pro",
+   "Checked before dispatch"
+  ],
+  "photos": [
+   "AC-212-1.webp",
+   "AC-212-2.webp"
+  ]
+ },
+ {
+  "code": "AC-213",
+  "kind": "accessory",
+  "series": "Mavic Pro",
+  "name": "Mavic Pro flight battery",
+  "price": 15000,
+  "stock": 10,
+  "warranty": 3,
+  "summary": "Replacement part for the DJI Mavic Pro. Check your model before ordering.",
+  "specs": [
+   "Fits DJI Mavic Pro",
+   "Checked before dispatch"
+  ],
+  "photos": [
+   "AC-213-1.webp"
+  ]
+ },
+ {
+  "code": "AC-214",
+  "kind": "accessory",
+  "series": "Mavic Pro",
+  "name": "Mavic Pro propellers, packed set",
+  "price": 8000,
+  "stock": 25,
+  "warranty": 3,
+  "summary": "Replacement part for the DJI Mavic Pro. Check your model before ordering.",
+  "specs": [
+   "Fits DJI Mavic Pro",
+   "Checked before dispatch"
+  ],
+  "photos": [
+   "AC-214-1.webp",
+   "AC-214-2.webp"
+  ]
+ },
+ {
+  "code": "AC-215",
+  "kind": "accessory",
+  "series": "Mavic Pro",
+  "name": "Mavic Pro motor",
+  "price": 5000,
+  "stock": 9,
+  "warranty": 3,
+  "summary": "Replacement part for the DJI Mavic Pro. Check your model before ordering.",
+  "specs": [
+   "Fits DJI Mavic Pro",
+   "Checked before dispatch"
+  ],
+  "photos": [
+   "AC-215-1.webp",
+   "AC-215-2.webp",
+   "AC-215-3.webp"
+  ]
+ },
+ {
+  "code": "AC-221",
+  "kind": "accessory",
+  "series": "Phantom 3",
+  "name": "Phantom 3 propellers",
+  "price": 7000,
+  "stock": 18,
+  "warranty": 3,
+  "summary": "Replacement part for the DJI Phantom 3. Check your model before ordering.",
+  "specs": [
+   "Fits DJI Phantom 3",
+   "Checked before dispatch"
+  ],
+  "photos": [
+   "AC-221-1.webp",
+   "AC-221-2.webp"
+  ]
+ },
+ {
+  "code": "AC-222",
+  "kind": "accessory",
+  "series": "Phantom 3",
+  "name": "Phantom 3 body shell",
+  "price": 30000,
+  "stock": 2,
+  "warranty": 3,
+  "summary": "Replacement part for the DJI Phantom 3. Check your model before ordering.",
+  "specs": [
+   "Fits DJI Phantom 3",
+   "Checked before dispatch"
+  ],
+  "photos": [
+   "AC-222-1.webp",
+   "AC-222-2.webp",
+   "AC-222-3.webp",
+   "AC-222-4.webp"
+  ]
+ },
+ {
+  "code": "AC-223",
+  "kind": "accessory",
+  "series": "Phantom 3",
+  "name": "Phantom 3 flight batteries, set of 4",
+  "price": 25000,
+  "stock": 5,
+  "warranty": 3,
+  "summary": "Replacement part for the DJI Phantom 3. Check your model before ordering.",
+  "specs": [
+   "Fits DJI Phantom 3",
+   "Checked before dispatch"
+  ],
+  "photos": [
+   "AC-223-1.webp",
+   "AC-223-2.webp",
+   "AC-223-3.webp",
+   "AC-223-4.webp"
+  ]
+ },
+ {
+  "code": "AC-224",
+  "kind": "accessory",
+  "series": "Phantom 3",
+  "name": "Phantom 3 gimbal camera",
+  "price": 22000,
+  "stock": 3,
+  "warranty": 3,
+  "summary": "Replacement part for the DJI Phantom 3. Check your model before ordering.",
+  "specs": [
+   "Fits DJI Phantom 3",
+   "Checked before dispatch"
+  ],
+  "photos": [
+   "AC-224-1.webp",
+   "AC-224-2.webp",
+   "AC-224-3.webp"
+  ]
+ },
+ {
+  "code": "AC-225",
+  "kind": "accessory",
+  "series": "Phantom 3",
+  "name": "Phantom 3 motors",
+  "price": 45000,
+  "stock": 6,
+  "warranty": 3,
+  "summary": "Replacement part for the DJI Phantom 3. Check your model before ordering.",
+  "specs": [
+   "Fits DJI Phantom 3",
+   "Checked before dispatch"
+  ],
+  "photos": [
+   "AC-225-1.webp",
+   "AC-225-2.webp"
+  ]
+ },
+ {
+  "code": "AC-231",
+  "kind": "accessory",
+  "series": "Phantom 4",
+  "name": "Phantom 4 flight battery",
+  "price": 10000,
+  "stock": 11,
+  "warranty": 3,
+  "summary": "Replacement part for the DJI Phantom 4. Check your model before ordering.",
+  "specs": [
+   "Fits DJI Phantom 4",
+   "Checked before dispatch"
+  ],
+  "photos": [
+   "AC-231-1.webp",
+   "AC-231-2.webp",
+   "AC-231-3.webp",
+   "AC-231-4.webp"
+  ]
+ },
+ {
+  "code": "AC-232",
+  "kind": "accessory",
+  "series": "Phantom 4",
+  "name": "Phantom 4 gimbal camera",
+  "price": 25000,
+  "stock": 3,
+  "warranty": 3,
+  "summary": "Replacement part for the DJI Phantom 4. Check your model before ordering.",
+  "specs": [
+   "Fits DJI Phantom 4",
+   "Checked before dispatch"
+  ],
+  "photos": [
+   "AC-232-1.webp",
+   "AC-232-2.webp",
+   "AC-232-3.webp"
+  ]
+ },
+ {
+  "code": "AC-233",
+  "kind": "accessory",
+  "series": "Phantom 4",
+  "name": "Phantom 4 propellers, set of 4",
+  "price": 10000,
+  "stock": 16,
+  "warranty": 3,
+  "summary": "Replacement part for the DJI Phantom 4. Check your model before ordering.",
+  "specs": [
+   "Fits DJI Phantom 4",
+   "Checked before dispatch"
+  ],
+  "photos": [
+   "AC-233-1.webp",
+   "AC-233-2.webp"
+  ]
+ },
+ {
+  "code": "AC-234",
+  "kind": "accessory",
+  "series": "Phantom 4",
+  "name": "Phantom 4 motors",
+  "price": 8000,
+  "stock": 8,
+  "warranty": 3,
+  "summary": "Replacement part for the DJI Phantom 4. Check your model before ordering.",
+  "specs": [
+   "Fits DJI Phantom 4",
+   "Checked before dispatch"
+  ],
+  "photos": [
+   "AC-234-1.webp",
+   "AC-234-2.webp"
+  ]
+ },
+ {
+  "code": "AC-235",
+  "kind": "accessory",
+  "series": "Phantom 4",
+  "name": "Phantom 4 body shell",
+  "price": 45000,
+  "stock": 2,
+  "warranty": 3,
+  "summary": "Replacement part for the DJI Phantom 4. Check your model before ordering.",
+  "specs": [
+   "Fits DJI Phantom 4",
+   "Checked before dispatch"
+  ],
+  "photos": [
+   "AC-235-1.webp",
+   "AC-235-2.webp",
+   "AC-235-3.webp",
+   "AC-235-4.webp"
+  ]
+ },
+ {
+  "code": "AC-241",
+  "kind": "accessory",
+  "series": "Inspire 2",
+  "name": "Inspire 2 propellers, set of 4",
+  "price": 1000,
+  "stock": 14,
+  "warranty": 3,
+  "summary": "Replacement part for the DJI Inspire 2. Check your model before ordering.",
+  "specs": [
+   "Fits DJI Inspire 2",
+   "Checked before dispatch"
+  ],
+  "photos": [
+   "AC-241-1.webp",
+   "AC-241-2.webp",
+   "AC-241-3.webp"
+  ]
+ },
+ {
+  "code": "AC-242",
+  "kind": "accessory",
+  "series": "Inspire 2",
+  "name": "Inspire 2 gimbal camera",
+  "price": 25000,
+  "stock": 2,
+  "warranty": 3,
+  "summary": "Replacement part for the DJI Inspire 2. Check your model before ordering.",
+  "specs": [
+   "Fits DJI Inspire 2",
+   "Checked before dispatch"
+  ],
+  "photos": [
+   "AC-242-1.webp",
+   "AC-242-2.webp",
+   "AC-242-3.webp"
+  ]
+ },
+ {
+  "code": "AC-243",
+  "kind": "accessory",
+  "series": "Inspire 2",
+  "name": "Inspire 2 motors, set of 4",
+  "price": 10000,
+  "stock": 5,
+  "warranty": 3,
+  "summary": "Replacement part for the DJI Inspire 2. Check your model before ordering.",
+  "specs": [
+   "Fits DJI Inspire 2",
+   "Checked before dispatch"
+  ],
+  "photos": [
+   "AC-243-1.webp",
+   "AC-243-2.webp",
+   "AC-243-3.webp"
+  ]
+ },
+ {
+  "code": "AC-244",
+  "kind": "accessory",
+  "series": "Inspire 2",
+  "name": "Inspire 2 flight batteries",
+  "price": 20000,
+  "stock": 4,
+  "warranty": 3,
+  "summary": "Replacement part for the DJI Inspire 2. Check your model before ordering.",
+  "specs": [
+   "Fits DJI Inspire 2",
+   "Checked before dispatch"
+  ],
+  "photos": [
+   "AC-244-1.webp",
+   "AC-244-2.webp"
+  ]
+ },
+ {
+  "code": "AC-245",
+  "kind": "accessory",
+  "series": "Inspire 2",
+  "name": "Inspire 2 carry case and body set",
+  "price": 30000,
+  "stock": 2,
+  "warranty": 3,
+  "summary": "Replacement part for the DJI Inspire 2. Check your model before ordering.",
+  "specs": [
+   "Fits DJI Inspire 2",
+   "Checked before dispatch"
+  ],
+  "photos": [
+   "AC-245-1.webp"
+  ]
+ },
+ {
+  "code": "AC-251",
+  "kind": "accessory",
+  "series": "Matrice 200",
+  "name": "Matrice 200 motors and speed controllers",
+  "price": 15000,
+  "stock": 4,
+  "warranty": 3,
+  "summary": "Replacement part for the DJI Matrice 200. Check your model before ordering.",
+  "specs": [
+   "Fits DJI Matrice 200",
+   "Checked before dispatch"
+  ],
+  "photos": [
+   "AC-251-1.webp",
+   "AC-251-2.webp"
+  ]
+ },
+ {
+  "code": "AC-252",
+  "kind": "accessory",
+  "series": "Matrice 200",
+  "name": "Matrice 200 flight battery",
+  "price": 30000,
+  "stock": 4,
+  "warranty": 3,
+  "summary": "Replacement part for the DJI Matrice 200. Check your model before ordering.",
+  "specs": [
+   "Fits DJI Matrice 200",
+   "Checked before dispatch"
+  ],
+  "photos": [
+   "AC-252-1.webp",
+   "AC-252-2.webp"
+  ]
+ }
+]
